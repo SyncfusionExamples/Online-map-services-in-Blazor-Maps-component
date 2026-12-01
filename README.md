@@ -38,15 +38,20 @@ This sample demonstrates how to integrate multiple online map service providers 
 2. Open the repository folder in Visual Studio Code.
 3. Open the integrated terminal.
 4. Navigate to the directory containing `OnlineMapService.csproj`.
-
-```bash
-dotnet restore
-dotnet run
-```
-
-5. Configure the required API keys for applicable map providers.
-6. Open the local URL displayed in the terminal after the application starts.
-
+5. Add valid provider keys for Bing Maps, Esri, Mapbox, and TomTom in the corresponding `UrlTemplate` configurations used by the sample.
+6. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+7. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+8. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
+9. Open the local URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
