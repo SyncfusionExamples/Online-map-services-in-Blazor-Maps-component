@@ -15,13 +15,13 @@ This sample demonstrates how to integrate multiple online map service providers 
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio with .NET 10 support, or Visual Studio Code
+- .NET 10 SDK
 - Valid API keys for Bing Maps, Esri, Mapbox, and TomTom map services when using those providers
 
 ## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio**
 
 1. Clone or download this repository.
 2. Open the `OnlineMapService.sln` solution file.
